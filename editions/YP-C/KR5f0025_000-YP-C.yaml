@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR5f0025/YP-C/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 靈寳畢法序道不可以言傳不可以名紀厯古以來昇仙達道者不爲少矣僕志慕前賢心懷大道不意運起刀兵時危世亂始以逃生寄跡江湖巖谷退而識性留心唯在清凈希夷厯看丹經累參道友止言養命之小端不說眞仙之大道因於終南山石壁間獲收靈寶經三十卷上部金誥書元始所著中部玉錄元皇所述下部眞原義太上所傳共數千言予宵衣旰食遠慮深省乃悟陰中有陽陽中有陰本天地升降之宜日月交合之理氣中生水水中生氣亦心腎交合之理比物之象道不遠人配合甲庚方驗金丹之有準抽添卯酉自然火候之無差紅鉛黑鉛徹底不成大藥金液玉液到頭方是還丹從無入有常懷征戰之心自下升高漸入希夷之域抽鉛添汞致二八之陰消換骨煉形使九三之陽長水源清濁辨於既濟之時內景眞虛識於坐忘之日玄機奥旨難以盡形方曰靈寶妙理可用入聖超凡總而爲三乘之法名靈寶畢法大道聖言不敢私入一己用傳洞賓足下道成勿祕當詒後來之士正陽眞人鍾離權雲房序
+  hash: sha256:c810f79c300f434eb18d9996fe2a4d3fa294d1dfad731f7b1f2acdfc02e3a737
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5f0025_YP-C_12weiji-01-0001a, image: JY148/12weiji-01-0001a.png}
+metadata:
+  title: 祕傳正陽真人靈寶畢法
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+  date: '2015-08-29 02:25:17.375629'
+  source:
+    repository: kanripo
+    path: KR5f0025/KR5f0025_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+hash: sha256:d1691965f1f9cca51863e6dbbff4751aabb9dd70bb4379a77458b358594dbef5

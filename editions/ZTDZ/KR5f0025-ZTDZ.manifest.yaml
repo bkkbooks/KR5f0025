@@ -1,0 +1,76 @@
+canonical_identifier: bkk:krp/KR5f0025/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5f0025/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 祕傳正陽真人靈寶畢法
+  date: '2015-08-29 02:25:17.375629'
+  source:
+    repository: kanripo
+    path: KR5f0025
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5f0025_000-ZTDZ.yaml, hash: 'sha256:8927b667cfd1f2781ae364b5c742e128128f17edfbed26a6df56e9fe78e3616e'}
+  - {seq: 1, filename: KR5f0025_001-ZTDZ.yaml, hash: 'sha256:fbe12301f2a39668f89804e40262d51a1259c25095237015774a72159f4862d7'}
+  - {seq: 2, filename: KR5f0025_002-ZTDZ.yaml, hash: 'sha256:56ff8ad101d77a2f90a46d3b20949b1d0307b777162f68c37d873f93fd6590ca'}
+  - {seq: 3, filename: KR5f0025_003-ZTDZ.yaml, hash: 'sha256:509c1202affc3c12d00962f5085313541bd061120e21d6bad422cc2f73a26608'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5f0025_000-ZTDZ.markers.yaml, hash: 'sha256:3defd97f09832c78a1470d0f4198855ce3aef5c985f22bed5abe06afce6251dd'}
+  - {seq: 1, role: markers, filename: assets/KR5f0025_001-ZTDZ.markers.yaml, hash: 'sha256:a649f9acf1eff45a485d5a66b869a78a1a5512a44319607b31926b92241a95e5'}
+  - {seq: 2, role: markers, filename: assets/KR5f0025_002-ZTDZ.markers.yaml, hash: 'sha256:37a59bca305d50d71d54aae140d6135a62755f290deaa12dddac4b34b519f76f'}
+  - {seq: 3, role: markers, filename: assets/KR5f0025_003-ZTDZ.markers.yaml, hash: 'sha256:467ac6d09cabf7df98bd071e35bea37ee8627c6533af81d311c2a0d2afca5302'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5f0025_SJB_000-280349c
+    span:
+    - body
+    - 0
+    - 365
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5f0025_SJB_001-280350b
+    span:
+    - body
+    - 0
+    - 4480
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5f0025_SJB_002-280355a
+    span:
+    - body
+    - 0
+    - 5398
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5f0025_SJB_003-280360c
+    span:
+    - body
+    - 0
+    - 3583
+  label: juan 003
+  type: section
+  level: 1
+hash: sha256:2cc3be75a08434147db17568e6b9234cff41f7fbd936bad9b07095f07ccd82be

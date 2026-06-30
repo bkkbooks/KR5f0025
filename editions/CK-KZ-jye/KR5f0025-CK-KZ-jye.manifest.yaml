@@ -1,0 +1,175 @@
+canonical_identifier: bkk:krp/KR5f0025/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5f0025/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 祕傳正陽真人靈寶畢法
+  date: '2015-08-29 02:25:17.375629'
+  source:
+    repository: kanripo
+    path: KR5f0025
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5f0025_000-CK-KZ-jye.yaml, hash: 'sha256:980c49967f0fe1c4fb0aaa447e1eaa3928f6899b17ae1066bd777fcdeb99ff20'}
+  - {seq: 1, filename: KR5f0025_001-CK-KZ-jye.yaml, hash: 'sha256:ae23a05bad6df4bad239fa63d85622096c9f861637566ed8e0b6c084be3ccee5'}
+  - {seq: 2, filename: KR5f0025_002-CK-KZ-jye.yaml, hash: 'sha256:2ae11ae99374b1f6cd462175fae8aa008660d4a3d09ab8fa00c4d3019ffe98be'}
+  - {seq: 3, filename: KR5f0025_003-CK-KZ-jye.yaml, hash: 'sha256:5e2f90ab16b28ec5a7bfeaf627be6248a672edc52db5cd16ceef2be159ea425d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5f0025_000-CK-KZ-jye.markers.yaml, hash: 'sha256:2df003e72ac8b6ed3f90a9177b2719132d156df29c78fa97ff814047f75f2f1b'}
+  - {seq: 1, role: markers, filename: assets/KR5f0025_001-CK-KZ-jye.markers.yaml, hash: 'sha256:4fcbd9ffb57acad834613c35880e2b7e661ea371fedf2108e9d1abb2220a692c'}
+  - {seq: 2, role: markers, filename: assets/KR5f0025_002-CK-KZ-jye.markers.yaml, hash: 'sha256:78c2e6362ba3dfc3125e2c7ab02a00de7e5aeccd5d14364705d37c67af72e249'}
+  - {seq: 3, role: markers, filename: assets/KR5f0025_003-CK-KZ-jye.markers.yaml, hash: 'sha256:7066807b3198856e1b6c7c44101b7f93569b5c0157df26ae9c1f77937cea7d96'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5f0025_CK-KZ-jye_000-h1
+    span:
+    - body
+    - 0
+    - 358
+  label: 靈寳畢法序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5f0025_CK-KZ-jye_001-h2
+    span:
+    - body
+    - 0
+    - 0
+  label: 小乘安樂延年法四門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5f0025_CK-KZ-jye_001-h3
+    span:
+    - body
+    - 0
+    - 1401
+  label: 匹配陰陽第一
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5f0025_CK-KZ-jye_001-h4
+    span:
+    - body
+    - 1401
+    - 2639
+  label: 聚散水火第二
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5f0025_CK-KZ-jye_001-h5
+    span:
+    - body
+    - 2639
+    - 3554
+  label: 交媾龍虎第三
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR5f0025_CK-KZ-jye_001-h6
+    span:
+    - body
+    - 3554
+    - 4512
+  label: 燒煉丹藥第四¶<md:KR5f0025_HFL_001-012a>
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5f0025_CK-KZ-jye_002-h1
+    span:
+    - body
+    - 0
+    - 0
+  label: ¶　　中乘長生不死法三門
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5f0025_CK-KZ-jye_002-h2
+    span:
+    - body
+    - 0
+    - 2441
+  label: 肘後飛金晶第五
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5f0025_CK-KZ-jye_002-h3
+    span:
+    - body
+    - 2441
+    - 3917
+  label: 玉液還丹第六¶<md:KR5f0025_HFL_002-008b>
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR5f0025_CK-KZ-jye_002-h4
+    span:
+    - body
+    - 3917
+    - 5307
+  label: 金液還丹第七
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5f0025_CK-KZ-jye_003-h1
+    span:
+    - body
+    - 0
+    - 0
+  label: ¶　　大乘超凡入聖法三門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5f0025_CK-KZ-jye_003-h2
+    span:
+    - body
+    - 0
+    - 1603
+  label: 朝元第八
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5f0025_CK-KZ-jye_003-h3
+    span:
+    - body
+    - 1603
+    - 2410
+  label: 內觀第九
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR5f0025_CK-KZ-jye_003-h4
+    span:
+    - body
+    - 2410
+    - 3546
+  label: 超脫第十
+  type: section
+  level: 3
+hash: sha256:48d54ca39e72f3469a51e5c6929fc4ebad02fceb10c3f77d6f32bb6ad467394f
