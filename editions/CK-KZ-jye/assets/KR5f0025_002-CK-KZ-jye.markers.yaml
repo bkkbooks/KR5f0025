@@ -346,6 +346,7 @@ markers:
   - {type: line-break, offset: 1308, content: '', id: KR5f0025_CK-KZ_02p014b01}
   - {type: line-break, offset: 1320, content: '', id: KR5f0025_CK-KZ_02p014b02}
   - {type: punctuation, offset: 1330, content: (, id: KR5f0025_CK-KZ-jye_002-bkkpn1}
+  - {type: voice, offset: 1330, length: 6, name: note, id: n1}
   - {type: punctuation, offset: 1334, content: ), id: KR5f0025_CK-KZ-jye_002-bkkpn2}
   - {type: 'kr:newline', offset: 1334, content: '
 
@@ -387,6 +388,7 @@ markers:
   - {type: line-break, offset: 1479, content: '', id: KR5f0025_CK-KZ_02p014b17}
   - {type: line-break, offset: 1494, content: '', id: KR5f0025_CK-KZ_02p014b18}
   - {type: punctuation, offset: 1502, content: (, id: KR5f0025_CK-KZ-jye_002-bkkpn5}
+  - {type: voice, offset: 1502, length: 7, name: note, id: n2}
   - {type: punctuation, offset: 1504, content: ), id: KR5f0025_CK-KZ-jye_002-bkkpn6}
   - {type: 'kr:newline', offset: 1504, content: '
 
@@ -487,15 +489,18 @@ markers:
       ', id: KR5f0025_CK-KZ-jye_002-bkkkrnewl90}
   - {type: line-break, offset: 1868, content: '', id: KR5f0025_CK-KZ_02p015b09}
   - {type: punctuation, offset: 1877, content: (, id: KR5f0025_CK-KZ-jye_002-bkkpn9}
+  - {type: voice, offset: 1877, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 1879, content: ), id: KR5f0025_CK-KZ-jye_002-bkkpn10}
   - {type: line-break, offset: 1886, content: '', id: KR5f0025_CK-KZ_02p015b10}
   - {type: punctuation, offset: 1891, content: (, id: KR5f0025_CK-KZ-jye_002-bkkpn11}
+  - {type: voice, offset: 1891, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 1895, content: ), id: KR5f0025_CK-KZ-jye_002-bkkpn12}
   - {type: 'kr:newline', offset: 1895, content: '
 
       ', id: KR5f0025_CK-KZ-jye_002-bkkkrnewl91}
   - {type: line-break, offset: 1895, content: '', id: KR5f0025_CK-KZ_02p015b11}
   - {type: punctuation, offset: 1901, content: (, id: KR5f0025_CK-KZ-jye_002-bkkpn13}
+  - {type: voice, offset: 1901, length: 2, name: note, id: n5}
   - {type: punctuation, offset: 1903, content: ), id: KR5f0025_CK-KZ-jye_002-bkkpn14}
   - {type: 'kr:newline', offset: 1903, content: '
 
@@ -802,6 +807,7 @@ markers:
   - {type: line-break, offset: 3037, content: '', id: KR5f0025_CK-KZ_02p018a18}
   - {type: line-break, offset: 3041, content: '', id: KR5f0025_CK-KZ_02p018a19}
   - {type: punctuation, offset: 3048, content: (, id: KR5f0025_CK-KZ-jye_002-bkkpn15}
+  - {type: voice, offset: 3048, length: 8, name: note, id: n6}
   - {type: punctuation, offset: 3056, content: ), id: KR5f0025_CK-KZ-jye_002-bkkpn16}
   - {type: line-break, offset: 3062, content: '', id: KR5f0025_CK-KZ_02p018a20}
   - {type: 'kr:newline', offset: 3065, content: '
@@ -834,6 +840,7 @@ markers:
   - {type: line-break, offset: 3161, content: '', id: KR5f0025_CK-KZ_02p018b05}
   - {type: line-break, offset: 3164, content: '', id: KR5f0025_CK-KZ_02p018b06}
   - {type: punctuation, offset: 3178, content: (, id: KR5f0025_CK-KZ-jye_002-bkkpn17}
+  - {type: voice, offset: 3178, length: 9, name: note, id: n7}
   - {type: line-break, offset: 3186, content: '', id: KR5f0025_CK-KZ_02p018b07}
   - {type: punctuation, offset: 3187, content: ), id: KR5f0025_CK-KZ-jye_002-bkkpn18}
   - {type: 'kr:newline', offset: 3189, content: '
@@ -841,8 +848,10 @@ markers:
       ', id: KR5f0025_CK-KZ-jye_002-bkkkrnewl155}
   - {type: line-break, offset: 3189, content: '', id: KR5f0025_CK-KZ_02p018b08}
   - {type: punctuation, offset: 3193, content: (, id: KR5f0025_CK-KZ-jye_002-bkkpn19}
+  - {type: voice, offset: 3193, length: 4, name: note, id: n8}
   - {type: punctuation, offset: 3197, content: ), id: KR5f0025_CK-KZ-jye_002-bkkpn20}
   - {type: punctuation, offset: 3201, content: (, id: KR5f0025_CK-KZ-jye_002-bkkpn21}
+  - {type: voice, offset: 3201, length: 6, name: note, id: n9}
   - {type: punctuation, offset: 3207, content: ), id: KR5f0025_CK-KZ-jye_002-bkkpn22}
   - {type: line-break, offset: 3211, content: '', id: KR5f0025_CK-KZ_02p018b09}
   - {type: 'kr:newline', offset: 3218, content: '
@@ -1404,4 +1413,4 @@ markers:
 
       ', id: KR5f0025_CK-KZ-jye_002-bkkkrnewl261}
   back: []
-hash: sha256:78c2e6362ba3dfc3125e2c7ab02a00de7e5aeccd5d14364705d37c67af72e249
+hash: sha256:8f47e3a52a9a06ecb1e9c86cd622bd16aceed2ef48c9c350b74631fb82fe4087
